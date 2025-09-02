@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Venta",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "OrFnkwhFK0SprwA-c2seDA",
+  "Reference": "yNBDMxpmY0i1VxSMiFfZtg/OrFnkwhFK0SprwA-c2seDA",
+  "ParentRef": "yNBDMxpmY0i1VxSMiFfZtg/fBNSA1zt20aAmQ0inAom-Q",
+  "Created": "2025-07-18T22:35:33.0794411Z",
+  "Updated": "2025-07-18T22:35:33.0794411Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

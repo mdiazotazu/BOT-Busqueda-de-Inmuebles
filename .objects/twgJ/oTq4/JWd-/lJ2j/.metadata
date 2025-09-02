@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Extraer datos de tabla",
+  "Type": "Element",
+  "Id": "lJ2jMbnKek2UzrGGCtu2wQ",
+  "Reference": "yNBDMxpmY0i1VxSMiFfZtg/lJ2jMbnKek2UzrGGCtu2wQ",
+  "ParentRef": "yNBDMxpmY0i1VxSMiFfZtg/JWd-3tftTUGT14u7QRchJQ",
+  "Created": "2025-07-17T04:04:14.9736464Z",
+  "Updated": "2025-07-17T04:04:14.9736464Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

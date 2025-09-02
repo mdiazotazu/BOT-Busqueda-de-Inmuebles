@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="qAr_K7ZK70uNQvErrwJXeA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="argenprop.com" CVScreenId="56dcbf85-41e6-49a0-856e-7798392f7fd0" CvElementArea="751, 421, 655, 55" CvType="InputBox" DesignTimeRectangle="754, 473, 647, 55" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='home-ubicacion' tag='INPUT' /&gt;" Guid="a20a1df4-dd20-437e-b08b-a4385d6bb09a" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Argenprop - Alquiler y venta de departamentos, casas y otros inmuebles' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="8c9581a5-724a-46da-b86f-999740443d46" CvTextArea="768, 491, 269, 21" CvTextArgument="Ingresá ubicación, barrio O localidad" CvType="Text" DesignTimeRectangle="768, 490, 270, 22" ElementType="Text" Guid="f2a4d664-8e29-4bd5-a5ab-17551fa3dd45" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="de520db5ddb5dad0520002e87dd1b859.png" xmlns="">0IzK886V3K0mPmRCbakDDNA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
