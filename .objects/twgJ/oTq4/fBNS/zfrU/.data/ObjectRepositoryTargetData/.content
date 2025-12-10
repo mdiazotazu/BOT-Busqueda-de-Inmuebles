@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="uK73zgjeb0-AO0hnJ_CdrA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="argenprop.com" CVScreenId="16fc69f0-7a0f-4a9a-b2d3-437f7273b717" CvElementArea="564, 362, 121, 46" CvType="Button" DesignTimeRectangle="565, 363, 121, 44" FullSelectorArgument="&lt;webctrl idx='2' tabindex='0' tag='DIV' /&gt;" Guid="3a961092-7c68-4fc1-831b-75adedeaec90" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Argenprop - Alquiler y venta de departamentos, casas y otros inmuebles' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="561, 171, 800, 366" FuzzySelectorArgument="&lt;webctrl type='' tag='DIV' class='container container-home' aaname='                                                  ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Propiedades en venta y alquiler&amp;#xA;&amp;#xA;Un lugar para cada etapa de tu vida&amp;#xA;&amp;#xA;Alquiler&amp;#xA;Venta&amp;#xA;Alquiler temporal&amp;#xA;Emprendimientos&amp;#xA;Countries&amp;#xA;Departamento&amp;#xA;&amp;#xA;Dormitorios&amp;#xA;&amp;#xA;Últimas búsquedas:&amp;#xA;Departamento en venta en Ramos Mejia&amp;#xA;Departamento en venta en Moron&amp;#xA;Departamento en alquiler en Moron&amp;#xA;&amp;#xA;Buscar por:&amp;#xA;&amp;#xA;Mapa&amp;#xA;Anunciante&amp;#xA;Cód. inmueble' /&gt;" Guid="58a6d6e6-077c-4b0a-8c7d-f5980587416d" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0bf7064128cb98485f6e7a3eda11bc4a.png" xmlns="">0AByjSDdiYU62ANSgpVz42A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

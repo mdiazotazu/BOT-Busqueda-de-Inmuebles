@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="kciFzBN5i0iWypcP7KkK1w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="argenprop.com" CVScreenId="86163bd2-e672-4ddd-aba1-f120a4e8c314" CvElementArea="109, 410, 142, 36" CvTextArea="151, 420, 56, 17" CvTextArgument="Alquiler" CvType="Button" DesignTimeRectangle="110, 411, 140, 34" ElementType="Button" FullSelectorArgument="&lt;webctrl id='alquiler' tag='BUTTON' /&gt;" Guid="57df5e31-4794-4e76-b07d-7de3cb8632db" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Argenprop - Alquiler y venta de departamentos, casas y otros inmuebles' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="4182db2ccc664f161846f7efe0db73c8.png" xmlns="">0uOCXr-K4-k2yoGAK1qRNuw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

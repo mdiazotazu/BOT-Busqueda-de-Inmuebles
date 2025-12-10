@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Argenprop - Alquiler y venta de depart",
+  "Type": "Screen",
+  "Id": "fBNSA1zt20aAmQ0inAom-Q",
+  "Reference": "yNBDMxpmY0i1VxSMiFfZtg/fBNSA1zt20aAmQ0inAom-Q",
+  "ParentRef": "yNBDMxpmY0i1VxSMiFfZtg/oTq4DuS3G0-SpQtRNGRimA",
+  "Created": "2025-07-18T22:33:11.1389647Z",
+  "Updated": "2025-07-18T22:33:11.1389647Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
