@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="LPD_BHMuWkGRgYHSK7gSbA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="argenprop.com/ph/venta/ramos-mejia" DesignTimeRectangle="1393, 493, 160, 47" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='filter-group' tag='P' /&gt;" Guid="95d1d686-cc6e-48fb-a44b-5eec9dca3414" ScopeSelectorArgument="&lt;html app='chrome.exe' title='757 PH en Venta en Ramos Mejia, Partido de La Matanza - Argenprop' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="88fc18eeed38b216610985e5a836268d.png" xmlns="">0u0nZmw7MmESYtLA6czrlWw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

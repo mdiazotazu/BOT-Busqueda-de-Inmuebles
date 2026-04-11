@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="RccK0EsO8UappGp2T7uzgQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="argenprop.com/ph/venta/ramos-mejia" CVScreenId="11792b39-df03-419c-9166-5c831299e3cc" CvElementArea="1369, 590, 21, 20" CvTextArea="1394, 594, 80, 16" CvTextArgument="Apto Crédito" CvType="CheckBox" DesignTimeRectangle="1371, 591, 144, 20" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='                     Apto Crédito                 ' parentid='generalesFilter' tag='SPAN' /&gt;" Guid="72c9c96b-ef7a-426f-a36e-2db02b3438cb" ScopeSelectorArgument="&lt;html app='chrome.exe' title='757 PH en Venta en Ramos Mejia, Partido de La Matanza - Argenprop' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="f9d5cb889e24691d4943cbeca8c3d129.png" xmlns="">039yBvC7FQkOZ2MnHNDHR0w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

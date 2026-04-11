@@ -20466,9 +20466,9 @@
     "restore": {
       "projectUniqueName": "Busqueda de Alquileres",
       "projectName": "Busqueda de Alquileres",
-      "projectPath": "C:\\Users\\USUARIO\\Documents\\UiPath\\Busqueda de Alquileres\\.local",
+      "projectPath": "C:\\Users\\USUARIO\\Documents\\UiPath\\BOT-Busqueda-de-Inmuebles-main\\.local",
       "packagesPath": "C:\\Users\\USUARIO\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\USUARIO\\Documents\\UiPath\\Busqueda de Alquileres\\.local",
+      "outputPath": "C:\\Users\\USUARIO\\Documents\\UiPath\\BOT-Busqueda-de-Inmuebles-main\\.local",
       "UsingMicrosoftNETSdk": false,
       "restoreAuditProperties": {
         "enableAudit": "False"

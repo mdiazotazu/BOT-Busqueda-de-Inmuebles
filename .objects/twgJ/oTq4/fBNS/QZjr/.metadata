@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Más filtros Más filtros",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "QZjroU5-s023YgAU3lQHHA",
+  "Reference": "yNBDMxpmY0i1VxSMiFfZtg/QZjroU5-s023YgAU3lQHHA",
+  "ParentRef": "yNBDMxpmY0i1VxSMiFfZtg/fBNSA1zt20aAmQ0inAom-Q",
+  "Created": "2026-04-11T17:49:14.0456893Z",
+  "Updated": "2026-04-11T17:49:14.0456893Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

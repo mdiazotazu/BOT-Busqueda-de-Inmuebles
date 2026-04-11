@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Apto Crédito",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "FTTHwmDxNkWssKyiIS3xyQ",
+  "Reference": "yNBDMxpmY0i1VxSMiFfZtg/FTTHwmDxNkWssKyiIS3xyQ",
+  "ParentRef": "yNBDMxpmY0i1VxSMiFfZtg/fBNSA1zt20aAmQ0inAom-Q",
+  "Created": "2026-04-11T17:49:56.5998892Z",
+  "Updated": "2026-04-11T17:49:56.5998892Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
